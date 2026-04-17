@@ -1,0 +1,13 @@
+{
+  "name": "github-contribution-widget",
+  "version": "1.0.0",
+  "description": "Fetches GitHub contribution data for the Rainmeter desktop widget",
+  "main": "fetch.js",
+  "scripts": {
+    "fetch": "node fetch.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0"
+  }
+}
